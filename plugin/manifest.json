@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "karen.tv-mirror",
+  "name": "TV Mirroring",
+  "version": "1.0.0",
+  "author": "karen",
+  "description": "Click to turn mirroring to the TV on or off",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "TV Mirroring", "description": "Click to turn mirroring to the TV on or off", "category": "Tools", "allowMultiple": false, "defaultSection": "right" }
+}
